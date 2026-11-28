@@ -37,6 +37,12 @@ people:
     caption: Canal Grande, Trieste, 2023.
   - file: trieste-sant-antonio.jpg
     caption: Church of Sant'Antonio Taumaturgo, Trieste, 2023.
+  - file: mexico-city-cathedral.jpg
+    caption: ""
+  - file: cleveland-sign.jpg
+    caption: ""
+  - file: snowy-forest-bridge.jpg
+    caption: ""
 
 smoky_mountain_trip:
   - file: smoky-park-sign.jpg
@@ -87,3 +93,5 @@ places:
     caption: Forest stream, Great Smoky Mountains
   - file: nashville-parthenon-columns.jpg
     caption: The Parthenon, Nashville
+  - file: smoky-sunset-panorama.jpg
+    caption: Great Smoky Mountains
