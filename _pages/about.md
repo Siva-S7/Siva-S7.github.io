@@ -31,7 +31,7 @@ where I work under the supervision of [Bernd Ulrich](https://www.math.purdue.edu
 My research is in **commutative algebra**, **algebraic geometry**, and **representation theory** and its interactions with commutative algebra. I am especially interested in linkage theory, perturbation of ideals, homological questions, and set-theoretic complete intersections.
 
 Before coming to Purdue, I completed my undergraduate studies at [Amrita University (Amrita Vishwa Vidyapeetham)](https://www.amrita.edu/) in Coimbatore, India.
-Outside of mathematics, I enjoy traveling and photography. Some of my favorite photos are on the [beyond math](/beyond-math/) page.
+Outside of mathematics, I enjoy travelling, music, dance, history, photography, and discussing politics. Some of my favorite photos are on the [beyond math](/beyond-math/) page.
 
 Here are my [Google Scholar](https://scholar.google.com/citations?user=0Iif41UAAAAJ) and [arXiv](https://arxiv.org/a/somasundaram_s_1) profiles.
 
