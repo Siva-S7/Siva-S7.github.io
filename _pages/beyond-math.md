@@ -60,9 +60,10 @@ nav_order: 5
 <div class="g-grid g-people">
 {% for p in site.data.gallery.smoky_mountain_trip %}
   {% assign small = p.file | split: '.' | first | append: '-480.webp' %}
+  {% assign cap_text = p.caption | strip %}
   <figure class="g-item">
-    <img src="{{ base | append: small | relative_url }}" data-full="{{ base | append: p.file | relative_url }}" alt="{{ p.caption | markdownify | strip_html | strip }}" loading="lazy" onerror="this.onerror=null;this.src=this.dataset.full">
-    <figcaption>{{ p.caption | markdownify | remove: '<p>' | remove: '</p>' }}</figcaption>
+    <img src="{{ base | append: small | relative_url }}" data-full="{{ base | append: p.file | relative_url }}" alt="{{ cap_text }}" loading="lazy" onerror="this.onerror=null;this.src=this.dataset.full">
+    {% if cap_text != "" %}<figcaption>{{ p.caption | markdownify | remove: '<p>' | remove: '</p>' }}</figcaption>{% endif %}
   </figure>
 {% endfor %}
 </div>
