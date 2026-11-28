@@ -15,6 +15,16 @@ nav_order: 5
 -->
 
 <div class="row justify-content-center">
+  <div class="col-sm-12 col-md-10 mt-3 mt-md-0">
+    {% include figure.liquid loading="eager" path="assets/img/gallery/trieste-2023-friends.jpg" title="Piazza Unità d'Italia, Trieste, 2023" class="img-fluid rounded z-depth-1" %}
+  </div>
+</div>
+<div class="caption">
+  Piazza Unità d'Italia, Trieste, May 2023, at the ICTP school and workshop on commutative algebra and algebraic geometry in prime characteristic, held in honor of Mel Hochster and Craig Huneke.
+  From left: Omkar, <a href="https://sites.google.com/view/adamlaclair/home">Adam LaClair</a>, me, <a href="https://sites.google.com/view/luisduartemath">Luís Duarte</a>, <a href="https://bhat-meghana.github.io">Meghana Bhat</a>, and <a href="https://manav77.github.io">Manav Batavia</a>.
+</div>
+
+<div class="row justify-content-center">
   <div class="col-sm-8 col-md-6 mt-3 mt-md-0">
     {% include figure.liquid loading="eager" path="assets/img/gallery/trieste.jpg" title="Trieste, Italy" class="img-fluid rounded z-depth-1" %}
   </div>
