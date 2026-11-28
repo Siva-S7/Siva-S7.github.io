@@ -74,7 +74,7 @@ people:
   - file: college-night-group.jpg
     caption: ""
 
-smoky_mountain_trip:
+friends_and_family:
   - file: smoky-park-sign.jpg
     caption: Great Smoky Mountains National Park.
   - file: smoky-sunset-group-4.jpg
@@ -97,6 +97,26 @@ smoky_mountain_trip:
     caption: ""
   - file: nashville-concert.jpg
     caption: Coldplay Music of the Spheres tour, Nashville.
+  - file: family-airport.jpg
+    caption: "With my family. Dad, [K. Somasundaram](https://www.amrita.edu/faculty/dr-somasundaram/), is Professor and Chair of Mathematics, Amrita University, Coimbatore."
+  - file: night-selfie-outdoors.jpg
+    caption: ""
+  - file: lafayette-pool-friends.jpg
+    caption: ""
+  - file: st-patricks-friends.jpg
+    caption: ""
+  - file: goa-night-friends.jpg
+    caption: ""
+  - file: baga-beach.jpg
+    caption: ""
+  - file: ice-cream-selfie.jpg
+    caption: ""
+  - file: waterfall-purdue-shirt.jpg
+    caption: ""
+  - file: waterfall-group.jpg
+    caption: ""
+  - file: friends-street-selfie.jpg
+    caption: ""
 
 places:
   - file: venice-grand-canal-night.jpg
@@ -136,24 +156,3 @@ places:
   - file: lafayette-courthouse-night.jpg
     caption: ""
 
-near_and_dear:
-  - file: family-airport.jpg
-    caption: "With my family. Dad, [K. Somasundaram](https://www.amrita.edu/faculty/dr-somasundaram/), is Professor and Chair of Mathematics, Amrita University, Coimbatore."
-  - file: night-selfie-outdoors.jpg
-    caption: ""
-  - file: lafayette-pool-friends.jpg
-    caption: ""
-  - file: st-patricks-friends.jpg
-    caption: ""
-  - file: goa-night-friends.jpg
-    caption: ""
-  - file: baga-beach.jpg
-    caption: ""
-  - file: ice-cream-selfie.jpg
-    caption: ""
-  - file: waterfall-purdue-shirt.jpg
-    caption: ""
-  - file: waterfall-group.jpg
-    caption: ""
-  - file: friends-street-selfie.jpg
-    caption: ""
