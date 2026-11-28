@@ -87,6 +87,7 @@ Delete the example entry that is already there.
 So that your own name shows underlined in the author lists, set `scholar: last_name:` and `first_name:` near line 348 of `_config.yml`.
 
 ### Adding a photo
+
 1. Go to the folder `assets/img/gallery/` → **Add file → Upload files** → drop your photos in (simple names, no spaces, e.g. `paris-2025.jpg`) → **Commit changes**.
 2. Edit `_data/gallery.yml` and add an entry for each photo, under `people:` (photos with people: medium tiles with a caption) or `places:` (no people: small tiles):
    ```
