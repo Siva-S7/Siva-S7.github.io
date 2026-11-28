@@ -37,10 +37,8 @@ people:
     caption: Canal Grande, Trieste, 2023.
   - file: trieste-sant-antonio.jpg
     caption: Church of Sant'Antonio Taumaturgo, Trieste, 2023.
-  - file: mexico-sunset.jpg
-    caption: "With Karen Smith, Mexico, for her 65th birthday conference."
   - file: mexico-city-cathedral.jpg
-    caption: ""
+    caption: "Metropolitan Cathedral, Mexico City."
   - file: snowy-forest-bridge.jpg
     caption: ""
   - file: cleveland-sign.jpg
@@ -95,3 +93,5 @@ places:
     caption: Forest stream, Great Smoky Mountains
   - file: nashville-parthenon-columns.jpg
     caption: The Parthenon, Nashville
+  - file: smoky-sunset-panorama.jpg
+    caption: Great Smoky Mountains
