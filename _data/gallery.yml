@@ -17,32 +17,18 @@ people:
       [Adam LaClair](https://sites.google.com/view/adamlaclair/home), me,
       [Luís Duarte](https://sites.google.com/view/luisduartemath),
       [Meghana Bhat](https://bhat-meghana.github.io), and [Manav Batavia](https://manav77.github.io).
-  - file: venice-canal-me.jpg
-    caption: On a bridge over a canal in Venice, 2023.
   - file: venice-canal-friend.jpg
     caption: With [Manav Batavia](https://manav77.github.io) on a canal bridge in Venice, 2023.
   - file: venice-canal-friend-2.jpg
     caption: With my childhood friend Kartick G Menon by a canal in Venice, 2023.
   - file: murano-friend.jpg
     caption: With [Manav Batavia](https://manav77.github.io) in Murano, Venice, 2023.
-  - file: murano-canal.jpg
-    caption: Along a canal in Murano, Venice, 2023.
-  - file: adriatic-coast.jpg
-    caption: By the Adriatic Sea.
-  - file: trieste.jpg
-    caption: Canal Grande, Trieste, 2023.
   - file: trieste-sant-antonio.jpg
     caption: Church of Sant'Antonio Taumaturgo, Trieste, 2023.
   - file: guanajuato-karen-smith.jpg
     caption: "With [Karen E. Smith](https://sites.lsa.umich.edu/kesmith/), Guanajuato, 2025."
-  - file: guanajuato-basilica.jpg
-    caption: ""
   - file: mexico-city-cathedral.jpg
     caption: "Metropolitan Cathedral, Mexico City."
-  - file: snowy-forest-bridge.jpg
-    caption: ""
-  - file: cleveland-sign.jpg
-    caption: ""
   - file: purdue-graduation.jpg
     caption: "With [Estephan Ashkarian](https://eashkari.github.io/), Purdue University."
   - file: conference-coffee.jpg
@@ -74,7 +60,7 @@ people:
   - file: college-night-group.jpg
     caption: ""
   - file: lecture-blackboard.jpg
-    caption: ""
+    caption: "[Bernd Ulrich](https://www.math.purdue.edu/people/bio/bulrich) lecturing at Jugal Bandi 2024, IIT Bombay."
 
 friends_and_family:
   - file: smoky-park-sign.jpg
@@ -112,8 +98,6 @@ friends_and_family:
   - file: baga-beach.jpg
     caption: ""
   - file: ice-cream-selfie.jpg
-    caption: ""
-  - file: waterfall-purdue-shirt.jpg
     caption: ""
   - file: waterfall-group.jpg
     caption: ""
@@ -162,5 +146,21 @@ places:
   - file: lafayette-courthouse-night.jpg
     caption: ""
   - file: india-temple.jpg
-    caption: ""
+    caption: "Valluvar Kottam, Chennai."
+  - file: venice-canal-me.jpg
+    caption: "On a bridge over a canal in Venice, 2023."
+  - file: murano-canal.jpg
+    caption: "Along a canal in Murano, Venice, 2023."
+  - file: adriatic-coast.jpg
+    caption: "By the Adriatic Sea, Trieste, 2023."
+  - file: trieste.jpg
+    caption: "Canal Grande, Trieste, 2023."
+  - file: snowy-forest-bridge.jpg
+    caption: "Snowy forest, Indiana."
+  - file: cleveland-sign.jpg
+    caption: "Cleveland, Ohio."
+  - file: guanajuato-basilica.jpg
+    caption: "Jardín de la Unión, Guanajuato, 2025."
+  - file: waterfall-purdue-shirt.jpg
+    caption: "Waterfall, Indiana."
 
