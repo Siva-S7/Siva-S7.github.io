@@ -1,0 +1,30 @@
+# Photos on the "beyond math" page.
+# To add a photo:
+#   1. Upload it into the folder assets/img/gallery/  (simple name, no spaces, e.g. paris-2025.jpg)
+#   2. Add an entry below (copy an existing one). Newest first within each list.
+#      file:    the file name
+#      caption: short text (links allowed in Markdown: [Name](https://...))
+#
+# people: photos with people in them; shown as medium tiles with captions.
+# places: photos without people; shown as small tiles (caption appears on hover and when opened).
+
+people:
+  - file: trieste-2023-friends.jpg
+    caption: >
+      Piazza Unità d'Italia, Trieste, May 2023, at the ICTP school and workshop on commutative algebra and
+      algebraic geometry in prime characteristic, in honor of Mel Hochster and Craig Huneke.
+      From left: [Omkar Javadekar](https://sites.google.com/view/omkar-math), [Adam LaClair](https://sites.google.com/view/adamlaclair/home),
+      me, [Luís Duarte](https://sites.google.com/view/luisduartemath), [Meghana Bhat](https://bhat-meghana.github.io),
+      and [Manav Batavia](https://manav77.github.io).
+  - file: trieste.jpg
+    caption: Canal Grande, Trieste, 2023.
+  - file: trieste-sant-antonio.jpg
+    caption: Church of Sant'Antonio Taumaturgo, Trieste, 2023.
+
+places:
+  - file: trieste-miramare.jpg
+    caption: Miramare Castle, Trieste
+  - file: trieste-canal-grande.jpg
+    caption: Canal Grande, Trieste
+  - file: trieste-seafront.jpg
+    caption: The Trieste seafront at dusk

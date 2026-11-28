@@ -87,15 +87,13 @@ Delete the example entry that is already there.
 So that your own name shows underlined in the author lists, set `scholar: last_name:` and `first_name:` near line 348 of `_config.yml`.
 
 ### Adding a photo
-
-1. Go to the folder `assets/img/gallery/` → **Add file → Upload files** → drop your photo in (use simple file names such as `paris.jpg`, with no spaces) → **Commit changes**.
-2. Edit `_pages/beyond-math.md` and copy the block
+1. Go to the folder `assets/img/gallery/` → **Add file → Upload files** → drop your photos in (simple names, no spaces, e.g. `paris-2025.jpg`) → **Commit changes**.
+2. Edit `_data/gallery.yml` and add an entry for each photo, under `people:` (photos with people: medium tiles with a caption) or `places:` (no people: small tiles):
    ```
-   <div class="col-sm-8 col-md-6 mt-3 mt-md-0">
-     {% include figure.liquid loading="eager" path="assets/img/gallery/trieste.jpg" title="Trieste, Italy" class="img-fluid rounded z-depth-1" %}
-   </div>
+     - file: paris-2025.jpg
+       caption: Eiffel Tower, Paris, 2025
    ```
-   then change the file name and the title. To show photos side by side, change `col-sm-8 col-md-6` to `col-sm` in each block.
+   The site makes small preview versions automatically, so the page stays fast even with many photos.
 
 ### Something broke?
 
