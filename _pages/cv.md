@@ -31,7 +31,3 @@ See the [talks](/talks/) page.
 ### Teaching
 
 See the [teaching](/teaching/) page.
-
-### Awards and Honors
-
-- [Award], [Year]
