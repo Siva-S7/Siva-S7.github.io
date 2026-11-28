@@ -33,6 +33,4 @@ My research is in **commutative algebra**, **algebraic geometry**, and **represe
 Before coming to Purdue, I completed my undergraduate studies at [Amrita University (Amrita Vishwa Vidyapeetham)](https://www.amrita.edu/) in Coimbatore, India.
 Outside of mathematics, I enjoy traveling and photography. Some of my favorite photos are on the [beyond math](/beyond-math/) page.
 
-<div class="social">
-  <div class="contact-icons">{% social_links %}</div>
-</div>
+Here are my [Google Scholar](https://scholar.google.com/citations?user=0Iif41UAAAAJ) and [arXiv](https://arxiv.org/a/somasundaram_s_1) profiles.

@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /teaching/
-title: teaching
+title: Teaching
 description: Courses I have taught or assisted at Purdue University.
 nav: true
 nav_order: 4
@@ -11,7 +11,12 @@ nav_order: 4
 
 | Term | Course | Role |
 | :--- | :----- | :--- |
-| [Fall 20XX] | [MA XXXXX: Course title] | [Teaching Assistant / Recitation Instructor] |
-| [Spring 20XX] | [MA XXXXX: Course title] | [Teaching Assistant] |
+| Fall 2026 | MA 26200: Linear Algebra and Differential Equations | Teaching Assistant |
+| Spring 2026 | MA 26200: Linear Algebra and Differential Equations | Teaching Assistant |
+| Fall 2025 | MA 16010: Applied Calculus I | Lecturer |
+| Fall 2024 | MA 26100: Multivariate Calculus | Teaching Assistant |
+| Spring 2024 | MA 26100: Multivariate Calculus | Teaching Assistant |
+| Spring 2023 | MA 26100: Multivariate Calculus | Teaching Assistant |
+| Spring 2023 | MA 16600: Analytic Geometry and Calculus II | Teaching Assistant |
 
-<!-- To add a course, copy one of the rows above and change the text. -->
+<!-- To add a course, copy one of the rows above and change the text. Most recent first. -->
