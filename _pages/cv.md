@@ -12,15 +12,17 @@ nav_order: 2
 
 - **Ph.D. in Mathematics**, Purdue University, West Lafayette, IN, [20XX]–present
   - Advisor: [Bernd Ulrich](https://www.math.purdue.edu/~bulrich/)
-- **Undergraduate degree** [add degree name, e.g. B.Sc. in Mathematics], Amrita University (Amrita Vishwa Vidyapeetham), Coimbatore, India, [Year]
+- **Undergraduate degree** [add degree name, e.g. B.Sc. in Mathematics], [Amrita University (Amrita Vishwa Vidyapeetham)](https://www.amrita.edu/), Coimbatore, India, [Year]
 
 ### Research Interests
 
-Commutative algebra, [add your topics]
+Commutative algebra, algebraic geometry, and representation theory and its interactions with commutative algebra; in particular linkage theory, perturbation of ideals, homological questions, and set-theoretic complete intersections.
 
 ### Publications and Preprints
 
-See the [publications](/publications/) page.
+- *Gorenstein linkage of ideals and doubly layered filtrations of MCM modules*, preprint (2026), [arXiv:2611.21901](https://arxiv.org/abs/2611.21901)
+
+See also the [publications](/publications/) page.
 
 ### Talks
 
