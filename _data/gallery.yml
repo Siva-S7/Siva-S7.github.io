@@ -35,6 +35,10 @@ people:
     caption: Canal Grande, Trieste, 2023.
   - file: trieste-sant-antonio.jpg
     caption: Church of Sant'Antonio Taumaturgo, Trieste, 2023.
+  - file: guanajuato-karen-smith.jpg
+    caption: ""
+  - file: guanajuato-basilica.jpg
+    caption: ""
   - file: mexico-city-cathedral.jpg
     caption: "Metropolitan Cathedral, Mexico City."
   - file: snowy-forest-bridge.jpg
@@ -93,3 +97,11 @@ places:
     caption: The Parthenon, Nashville
   - file: smoky-sunset-panorama.jpg
     caption: Great Smoky Mountains
+  - file: guanajuato-lake.jpg
+    caption: ""
+  - file: guanajuato-street.jpg
+    caption: ""
+  - file: guanajuato-wine.jpg
+    caption: ""
+  - file: guanajuato-basilica-interior.jpg
+    caption: ""
