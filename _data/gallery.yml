@@ -27,8 +27,6 @@ people:
     caption: With [Manav Batavia](https://manav77.github.io) in Murano, Venice, 2023.
   - file: murano-canal.jpg
     caption: Along a canal in Murano, Venice, 2023.
-  - file: venice-san-marco-lagoon.jpg
-    caption: On the Venetian lagoon, with the St Mark's Campanile and the Doge's Palace behind, Venice, 2023.
   - file: adriatic-coast.jpg
     caption: By the Adriatic Sea.
   - file: trieste.jpg
@@ -45,6 +43,56 @@ people:
     caption: ""
   - file: cleveland-sign.jpg
     caption: ""
+  - file: purdue-graduation.jpg
+    caption: ""
+  - file: lafayette-pool-friends.jpg
+    caption: ""
+  - file: st-patricks-friends.jpg
+    caption: ""
+  - file: conference-coffee.jpg
+    caption: ""
+  - file: guanajuato-basilica-inside.jpg
+    caption: ""
+  - file: family-airport.jpg
+    caption: ""
+  - file: iit-bombay-professor-1.jpg
+    caption: ""
+  - file: iit-bombay-professor-2.jpg
+    caption: ""
+  - file: iit-bombay-professors-3.jpg
+    caption: ""
+  - file: iit-bombay-conference-friend.jpg
+    caption: ""
+  - file: iit-bombay-group.jpg
+    caption: ""
+  - file: india-beach-friends.jpg
+    caption: ""
+  - file: goa-night-friends.jpg
+    caption: ""
+  - file: baga-beach.jpg
+    caption: ""
+  - file: ice-cream-selfie.jpg
+    caption: ""
+  - file: family-balcony-india.jpg
+    caption: ""
+  - file: night-selfie-outdoors.jpg
+    caption: ""
+  - file: waterfall-purdue-shirt.jpg
+    caption: ""
+  - file: waterfall-group.jpg
+    caption: ""
+  - file: friends-street-selfie.jpg
+    caption: ""
+  - file: quilting-room.jpg
+    caption: ""
+  - file: amrita-classmates.jpg
+    caption: ""
+  - file: amrita-campus-group.jpg
+    caption: ""
+  - file: amrita-conference-professors.jpg
+    caption: ""
+  - file: college-night-group.jpg
+    caption: ""
 
 smoky_mountain_trip:
   - file: smoky-park-sign.jpg
@@ -57,13 +105,7 @@ smoky_mountain_trip:
     caption: ""
   - file: smoky-alum-cave.jpg
     caption: ""
-  - file: smoky-hiking-selfie.jpg
-    caption: ""
-  - file: smoky-cave-group.jpg
-    caption: ""
   - file: smoky-creek-standing.jpg
-    caption: ""
-  - file: smoky-creek-sitting.jpg
     caption: ""
   - file: smoky-suspension-bridge.jpg
     caption: ""
@@ -75,8 +117,6 @@ smoky_mountain_trip:
     caption: ""
   - file: nashville-concert.jpg
     caption: Coldplay Music of the Spheres tour, Nashville.
-  - file: nashville-night-group.jpg
-    caption: ""
 
 places:
   - file: venice-grand-canal-night.jpg
@@ -104,4 +144,14 @@ places:
   - file: guanajuato-wine.jpg
     caption: ""
   - file: guanajuato-basilica-interior.jpg
+    caption: ""
+  - file: library-reading-room.jpg
+    caption: ""
+  - file: mexico-bellas-artes.jpg
+    caption: ""
+  - file: notre-dame-basilica.jpg
+    caption: ""
+  - file: india-courtyard.jpg
+    caption: ""
+  - file: lafayette-courthouse-night.jpg
     caption: ""

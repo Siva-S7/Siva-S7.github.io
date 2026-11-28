@@ -14,7 +14,9 @@ nav_order: 2
 
 ### Seminar Talks
 
-- **[Talk title]**, Commutative Algebra Seminar, Purdue University, [Month Year]
+- **Local Cohomology**, Student Commutative Algebra Seminar, Purdue University, 2024
+- **A Simple Proof of Erdos-Gallai Theorem**, Purdue University, 2023
+- **Proof of Strong Masons Conjecture**, Student Colloquium, Purdue University, 2023
 
 ### Conferences and Workshops Attended
 
