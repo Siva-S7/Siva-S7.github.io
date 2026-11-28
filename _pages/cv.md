@@ -22,7 +22,7 @@ Commutative algebra, algebraic geometry, and representation theory and its inter
 
 - *Gorenstein linkage of ideals and doubly layered filtrations of MCM modules*, preprint (2026), [arXiv:2611.21901](https://arxiv.org/abs/2611.21901)
 
-See also my [arXiv author page](https://arxiv.org/a/somasundaram_s_1) and the [publications](/publications/) page.
+See also my [arXiv author page](https://arxiv.org/a/somasundaram_s_1), [Google Scholar profile](https://scholar.google.com/citations?user=0Iif41UAAAAJ) and the [publications](/publications/) page.
 
 ### Talks
 
