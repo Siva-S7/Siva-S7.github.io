@@ -45,15 +45,9 @@ people:
     caption: ""
   - file: purdue-graduation.jpg
     caption: "With [Estephan Ashkarian](https://eashkari.github.io/), Purdue University."
-  - file: lafayette-pool-friends.jpg
-    caption: ""
-  - file: st-patricks-friends.jpg
-    caption: ""
   - file: conference-coffee.jpg
     caption: ""
   - file: guanajuato-basilica-inside.jpg
-    caption: ""
-  - file: family-airport.jpg
     caption: ""
   - file: iit-bombay-professor-1.jpg
     caption: "With [Ananthnarayan Hariharan](https://www.math.iitb.ac.in/~hariharan/), Jugal Bandi 2024, IIT Bombay."
@@ -67,21 +61,7 @@ people:
     caption: ""
   - file: india-beach-friends.jpg
     caption: ""
-  - file: goa-night-friends.jpg
-    caption: ""
-  - file: baga-beach.jpg
-    caption: ""
-  - file: ice-cream-selfie.jpg
-    caption: ""
   - file: family-balcony-india.jpg
-    caption: ""
-  - file: night-selfie-outdoors.jpg
-    caption: ""
-  - file: waterfall-purdue-shirt.jpg
-    caption: ""
-  - file: waterfall-group.jpg
-    caption: ""
-  - file: friends-street-selfie.jpg
     caption: ""
   - file: quilting-room.jpg
     caption: "With [Irena Swanson](https://www.math.purdue.edu/~iswanso/) (left), [A.V. Jayanthan](https://home.iitm.ac.in/jayanav/) (middle), and [Siamak Yassemi](https://en.wikipedia.org/wiki/Siamak_Yassemi) (right), Irena explaining her quilt arts."
@@ -154,4 +134,26 @@ places:
   - file: india-courtyard.jpg
     caption: ""
   - file: lafayette-courthouse-night.jpg
+    caption: ""
+
+near_and_dear:
+  - file: family-airport.jpg
+    caption: "With my family. Dad, [K. Somasundaram](https://www.amrita.edu/faculty/dr-somasundaram/), is Professor and Chair of Mathematics, Amrita University, Coimbatore."
+  - file: night-selfie-outdoors.jpg
+    caption: ""
+  - file: lafayette-pool-friends.jpg
+    caption: ""
+  - file: st-patricks-friends.jpg
+    caption: ""
+  - file: goa-night-friends.jpg
+    caption: ""
+  - file: baga-beach.jpg
+    caption: ""
+  - file: ice-cream-selfie.jpg
+    caption: ""
+  - file: waterfall-purdue-shirt.jpg
+    caption: ""
+  - file: waterfall-group.jpg
+    caption: ""
+  - file: friends-street-selfie.jpg
     caption: ""
