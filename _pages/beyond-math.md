@@ -23,11 +23,22 @@ nav_order: 5
   #g-view img { max-width: 92vw; max-height: 78vh; display: block; margin: auto; border-radius: 6px; }
   #g-view .g-cap { color: #eee; text-align: center; font-size: 0.9rem; margin-top: 0.5rem; max-width: 92vw; }
   #g-view .g-cap a { color: #9cf; }
-  #g-close { position: fixed; top: 12px; right: 18px; font-size: 2rem; color: #fff; background: none; border: 0; cursor: pointer; z-index: 10; }
-  #g-prev, #g-next { position: fixed; top: 50%; transform: translateY(-50%); font-size: 2.5rem; color: #fff; background: rgba(0,0,0,.4); border: 0; cursor: pointer; padding: 0.3rem 0.7rem; border-radius: 50%; z-index: 10; line-height: 1; }
-  #g-prev { left: 12px; }
-  #g-next { right: 12px; }
-  #g-prev:hover, #g-next:hover { background: rgba(255,255,255,.25); }
+  #g-close { position: fixed; top: 10px; right: 14px; font-size: 1.6rem; color: #fff; background: rgba(0,0,0,.45); border: 0; cursor: pointer; z-index: 10; width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); transition: background .2s; }
+  #g-close:hover { background: rgba(255,255,255,.2); }
+  .g-nav { position: fixed; top: 50%; transform: translateY(-50%); border: 0; cursor: pointer; z-index: 10; background: rgba(0,0,0,.35); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); border-radius: 50%; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; transition: background .2s, transform .2s; padding: 0; }
+  .g-nav:hover { background: rgba(255,255,255,.18); }
+  .g-nav:active { transform: translateY(-50%) scale(.9); }
+  .g-nav svg { width: 22px; height: 22px; stroke: #fff; fill: none; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+  #g-prev { left: 10px; }
+  #g-next { right: 10px; }
+  @media (max-width: 600px) {
+    .g-nav { width: 42px; height: 42px; background: rgba(0,0,0,.5); }
+    .g-nav svg { width: 20px; height: 20px; }
+    #g-prev { left: 6px; }
+    #g-next { right: 6px; }
+    #g-close { top: 8px; right: 8px; width: 36px; height: 36px; font-size: 1.4rem; }
+  }
+  #g-counter { position: fixed; bottom: 14px; left: 50%; transform: translateX(-50%); color: rgba(255,255,255,.6); font-size: 0.8rem; z-index: 10; }
 </style>
 
 {% assign base = '/assets/img/gallery/' %}
@@ -69,15 +80,16 @@ nav_order: 5
 
 <dialog id="g-view">
   <button id="g-close" aria-label="Close">&times;</button>
-  <button id="g-prev" aria-label="Previous">&#8249;</button>
-  <button id="g-next" aria-label="Next">&#8250;</button>
+  <button id="g-prev" class="g-nav" aria-label="Previous"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button>
+  <button id="g-next" class="g-nav" aria-label="Next"><svg viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18"/></svg></button>
   <img alt="">
   <div class="g-cap"></div>
+  <div id="g-counter"></div>
 </dialog>
 
 <script>
   (function () {
-    const d = document.getElementById("g-view"), im = d.querySelector("img"), cap = d.querySelector(".g-cap");
+    const d = document.getElementById("g-view"), im = d.querySelector("img"), cap = d.querySelector(".g-cap"), ctr = document.getElementById("g-counter");
     const all = Array.from(document.querySelectorAll(".g-item img"));
     let cur = 0;
     function show(i) {
@@ -87,16 +99,26 @@ nav_order: 5
       im.alt = t.alt;
       const fc = t.parentElement.querySelector("figcaption");
       cap.innerHTML = fc ? fc.innerHTML : t.dataset.cap || "";
+      ctr.textContent = (i + 1) + " / " + all.length;
     }
+    function prev() { show((cur - 1 + all.length) % all.length); }
+    function next() { show((cur + 1) % all.length); }
     all.forEach((t, i) => { t.addEventListener("click", () => { show(i); d.showModal(); }); });
-    document.getElementById("g-prev").onclick = (e) => { e.stopPropagation(); show((cur - 1 + all.length) % all.length); };
-    document.getElementById("g-next").onclick = (e) => { e.stopPropagation(); show((cur + 1) % all.length); };
+    document.getElementById("g-prev").onclick = (e) => { e.stopPropagation(); prev(); };
+    document.getElementById("g-next").onclick = (e) => { e.stopPropagation(); next(); };
     document.getElementById("g-close").onclick = () => d.close();
     d.addEventListener("click", (e) => { if (e.target === d) d.close(); });
     d.addEventListener("keydown", (e) => {
-      if (e.key === "ArrowLeft") show((cur - 1 + all.length) % all.length);
-      else if (e.key === "ArrowRight") show((cur + 1) % all.length);
+      if (e.key === "ArrowLeft") prev();
+      else if (e.key === "ArrowRight") next();
       else if (e.key === "Escape") d.close();
     });
+    let tx = 0;
+    d.addEventListener("touchstart", (e) => { tx = e.changedTouches[0].clientX; }, { passive: true });
+    d.addEventListener("touchend", (e) => {
+      const dx = e.changedTouches[0].clientX - tx;
+      if (dx > 50) prev();
+      else if (dx < -50) next();
+    }, { passive: true });
   })();
 </script>
