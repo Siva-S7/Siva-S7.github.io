@@ -56,7 +56,7 @@ nav_order: 5
 {% endfor %}
 </div>
 
-### Smoky Mountain Trip
+### Adventures with Friends
 
 <div class="g-grid g-people">
 {% for p in site.data.gallery.smoky_mountain_trip %}
