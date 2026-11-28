@@ -2,14 +2,16 @@
 layout: page
 permalink: /teaching/
 title: teaching
-description: Course materials, schedules, and resources for classes taught.
+description: Courses I have taught or assisted at Purdue University.
 nav: true
-nav_order: 6
-calendar: true
+nav_order: 3
 ---
 
-This page displays a collection of courses with detailed schedules, materials, and resources. You can organize your courses by years, terms, or topics.
+### Purdue University
 
-{% include calendar.liquid calendar_id='test@gmail.com' timezone='Asia/Shanghai' %}
+| Term | Course | Role |
+| :--- | :----- | :--- |
+| [Fall 20XX] | [MA XXXXX: Course title] | [Teaching Assistant / Recitation Instructor] |
+| [Spring 20XX] | [MA XXXXX: Course title] | [Teaching Assistant] |
 
-{% include courses.liquid %}
+<!-- To add a course, copy one of the rows above and change the text. -->
