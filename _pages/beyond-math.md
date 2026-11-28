@@ -21,7 +21,7 @@ nav_order: 5
 </div>
 <div class="caption">
   Piazza Unità d'Italia, Trieste, May 2023, at the ICTP school and workshop on commutative algebra and algebraic geometry in prime characteristic, held in honor of Mel Hochster and Craig Huneke.
-  From left: Omkar, <a href="https://sites.google.com/view/adamlaclair/home">Adam LaClair</a>, me, <a href="https://sites.google.com/view/luisduartemath">Luís Duarte</a>, <a href="https://bhat-meghana.github.io">Meghana Bhat</a>, and <a href="https://manav77.github.io">Manav Batavia</a>.
+  From left: <a href="https://sites.google.com/view/omkar-math">Omkar Javadekar</a>, <a href="https://sites.google.com/view/adamlaclair/home">Adam LaClair</a>, me, <a href="https://sites.google.com/view/luisduartemath">Luís Duarte</a>, <a href="https://bhat-meghana.github.io">Meghana Bhat</a>, and <a href="https://manav77.github.io">Manav Batavia</a>.
 </div>
 
 <div class="row justify-content-center">
