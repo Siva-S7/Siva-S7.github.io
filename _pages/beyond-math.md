@@ -20,10 +20,14 @@ nav_order: 5
   .g-item figcaption { font-size: 0.8rem; line-height: 1.35; margin-top: 0.35rem; color: var(--global-text-color-light); }
   #g-view { border: 0; padding: 0; background: transparent; max-width: 95vw; max-height: 95vh; }
   #g-view::backdrop { background: rgba(0,0,0,.85); }
-  #g-view img { max-width: 92vw; max-height: 82vh; display: block; margin: auto; border-radius: 6px; }
+  #g-view img { max-width: 92vw; max-height: 78vh; display: block; margin: auto; border-radius: 6px; }
   #g-view .g-cap { color: #eee; text-align: center; font-size: 0.9rem; margin-top: 0.5rem; max-width: 92vw; }
   #g-view .g-cap a { color: #9cf; }
-  #g-close { position: fixed; top: 12px; right: 18px; font-size: 2rem; color: #fff; background: none; border: 0; cursor: pointer; }
+  #g-close { position: fixed; top: 12px; right: 18px; font-size: 2rem; color: #fff; background: none; border: 0; cursor: pointer; z-index: 10; }
+  #g-prev, #g-next { position: fixed; top: 50%; transform: translateY(-50%); font-size: 2.5rem; color: #fff; background: rgba(0,0,0,.4); border: 0; cursor: pointer; padding: 0.3rem 0.7rem; border-radius: 50%; z-index: 10; line-height: 1; }
+  #g-prev { left: 12px; }
+  #g-next { right: 12px; }
+  #g-prev:hover, #g-next:hover { background: rgba(255,255,255,.25); }
 </style>
 
 {% assign base = '/assets/img/gallery/' %}
@@ -32,6 +36,18 @@ nav_order: 5
 
 <div class="g-grid g-people">
 {% for p in site.data.gallery.people %}
+  {% assign small = p.file | split: '.' | first | append: '-480.webp' %}
+  <figure class="g-item">
+    <img src="{{ base | append: small | relative_url }}" data-full="{{ base | append: p.file | relative_url }}" alt="{{ p.caption | markdownify | strip_html | strip }}" loading="lazy" onerror="this.onerror=null;this.src=this.dataset.full">
+    <figcaption>{{ p.caption | markdownify | remove: '<p>' | remove: '</p>' }}</figcaption>
+  </figure>
+{% endfor %}
+</div>
+
+### Smoky Mountain Trip
+
+<div class="g-grid g-people">
+{% for p in site.data.gallery.smoky_mountain_trip %}
   {% assign small = p.file | split: '.' | first | append: '-480.webp' %}
   <figure class="g-item">
     <img src="{{ base | append: small | relative_url }}" data-full="{{ base | append: p.file | relative_url }}" alt="{{ p.caption | markdownify | strip_html | strip }}" loading="lazy" onerror="this.onerror=null;this.src=this.dataset.full">
@@ -53,6 +69,8 @@ nav_order: 5
 
 <dialog id="g-view">
   <button id="g-close" aria-label="Close">&times;</button>
+  <button id="g-prev" aria-label="Previous">&#8249;</button>
+  <button id="g-next" aria-label="Next">&#8250;</button>
   <img alt="">
   <div class="g-cap"></div>
 </dialog>
@@ -60,16 +78,25 @@ nav_order: 5
 <script>
   (function () {
     const d = document.getElementById("g-view"), im = d.querySelector("img"), cap = d.querySelector(".g-cap");
-    document.querySelectorAll(".g-item img").forEach((t) => {
-      t.addEventListener("click", () => {
-        im.src = t.dataset.full;
-        im.alt = t.alt;
-        const fc = t.parentElement.querySelector("figcaption");
-        cap.innerHTML = fc ? fc.innerHTML : t.dataset.cap || "";
-        d.showModal();
-      });
-    });
+    const all = Array.from(document.querySelectorAll(".g-item img"));
+    let cur = 0;
+    function show(i) {
+      cur = i;
+      const t = all[i];
+      im.src = t.dataset.full;
+      im.alt = t.alt;
+      const fc = t.parentElement.querySelector("figcaption");
+      cap.innerHTML = fc ? fc.innerHTML : t.dataset.cap || "";
+    }
+    all.forEach((t, i) => { t.addEventListener("click", () => { show(i); d.showModal(); }); });
+    document.getElementById("g-prev").onclick = (e) => { e.stopPropagation(); show((cur - 1 + all.length) % all.length); };
+    document.getElementById("g-next").onclick = (e) => { e.stopPropagation(); show((cur + 1) % all.length); };
     document.getElementById("g-close").onclick = () => d.close();
     d.addEventListener("click", (e) => { if (e.target === d) d.close(); });
+    d.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowLeft") show((cur - 1 + all.length) % all.length);
+      else if (e.key === "ArrowRight") show((cur + 1) % all.length);
+      else if (e.key === "Escape") d.close();
+    });
   })();
 </script>

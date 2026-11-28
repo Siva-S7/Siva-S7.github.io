@@ -9,21 +9,22 @@
 # places: photos without people; shown as small tiles (caption appears on hover and when opened).
 
 people:
+  - file: ictp-2023-group.jpg
+    caption: ICTP, Trieste, May 2023.
   - file: trieste-2023-friends.jpg
     caption: >
-      Piazza Unità d'Italia, Trieste, May 2023, at the ICTP school and workshop on commutative algebra and
-      algebraic geometry in prime characteristic, in honor of Mel Hochster and Craig Huneke.
-      From left: [Omkar Javadekar](https://sites.google.com/view/omkar-math), [Adam LaClair](https://sites.google.com/view/adamlaclair/home),
-      me, [Luís Duarte](https://sites.google.com/view/luisduartemath), [Meghana Bhat](https://bhat-meghana.github.io),
-      and [Manav Batavia](https://manav77.github.io).
+      Trieste, May 2023. From left: [Omkar Javadekar](https://sites.google.com/view/omkar-math),
+      [Adam LaClair](https://sites.google.com/view/adamlaclair/home), me,
+      [Luís Duarte](https://sites.google.com/view/luisduartemath),
+      [Meghana Bhat](https://bhat-meghana.github.io), and [Manav Batavia](https://manav77.github.io).
   - file: venice-canal-me.jpg
     caption: On a bridge over a canal in Venice, 2023.
   - file: venice-canal-friend.jpg
-    caption: With a friend on a canal bridge in Venice, 2023.
+    caption: With [Manav Batavia](https://manav77.github.io) on a canal bridge in Venice, 2023.
   - file: venice-canal-friend-2.jpg
     caption: With my childhood friend Kartick G Menon by a canal in Venice, 2023.
   - file: murano-friend.jpg
-    caption: With a friend in Murano, Venice, 2023.
+    caption: With [Manav Batavia](https://manav77.github.io) in Murano, Venice, 2023.
   - file: murano-canal.jpg
     caption: Along a canal in Murano, Venice, 2023.
   - file: venice-san-marco-lagoon.jpg
@@ -36,6 +37,38 @@ people:
     caption: Canal Grande, Trieste, 2023.
   - file: trieste-sant-antonio.jpg
     caption: Church of Sant'Antonio Taumaturgo, Trieste, 2023.
+
+smoky_mountain_trip:
+  - file: smoky-park-sign.jpg
+    caption: Great Smoky Mountains National Park.
+  - file: smoky-sunset-group-4.jpg
+    caption: Sunset at the Smokies with friends.
+  - file: smoky-sunset-group-3.jpg
+    caption: Sunset at the Smokies with friends.
+  - file: smoky-sunset-silhouette.jpg
+    caption: Sunset silhouette, Great Smoky Mountains.
+  - file: smoky-alum-cave.jpg
+    caption: Alum Cave Trailhead, Great Smoky Mountains.
+  - file: smoky-hiking-selfie.jpg
+    caption: Hiking in the Smokies with friends.
+  - file: smoky-cave-group.jpg
+    caption: Group selfie on a hike in the Smokies.
+  - file: smoky-creek-standing.jpg
+    caption: By a creek in the Smokies.
+  - file: smoky-creek-sitting.jpg
+    caption: By a creek in the Smokies.
+  - file: smoky-suspension-bridge.jpg
+    caption: On a suspension bridge in the Smokies.
+  - file: smoky-viewpoint-group.jpg
+    caption: At a viewpoint with friends.
+  - file: smoky-deck-friends.jpg
+    caption: Mountain views with friends.
+  - file: nashville-parthenon-athena.jpg
+    caption: At the Athena statue, the Parthenon, Nashville.
+  - file: nashville-concert.jpg
+    caption: Coldplay Music of the Spheres tour, Nashville.
+  - file: nashville-night-group.jpg
+    caption: Night out in Nashville with friends.
 
 places:
   - file: venice-grand-canal-night.jpg
@@ -50,3 +83,7 @@ places:
     caption: Canal Grande, Trieste
   - file: trieste-seafront.jpg
     caption: The Trieste seafront at dusk
+  - file: smoky-forest-stream.jpg
+    caption: Forest stream, Great Smoky Mountains
+  - file: nashville-parthenon-columns.jpg
+    caption: The Parthenon, Nashville
