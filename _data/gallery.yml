@@ -73,6 +73,8 @@ people:
     caption: "With [R. Balasubramanian](https://en.wikipedia.org/wiki/Ramachandran_Balasubramanian) and [Gyula O.H. Katona](https://users.renyi.hu/~ohkatona/), Graph Theory Conference, Amrita University, 2019."
   - file: college-night-group.jpg
     caption: ""
+  - file: lecture-blackboard.jpg
+    caption: ""
 
 friends_and_family:
   - file: smoky-park-sign.jpg
@@ -117,6 +119,10 @@ friends_and_family:
     caption: ""
   - file: friends-street-selfie.jpg
     caption: ""
+  - file: hiking-stairs-friends.jpg
+    caption: ""
+  - file: forest-friend.jpg
+    caption: ""
 
 places:
   - file: venice-grand-canal-night.jpg
@@ -154,5 +160,7 @@ places:
   - file: india-courtyard.jpg
     caption: ""
   - file: lafayette-courthouse-night.jpg
+    caption: ""
+  - file: india-temple.jpg
     caption: ""
 
