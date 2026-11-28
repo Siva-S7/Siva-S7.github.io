@@ -3,7 +3,7 @@ layout: page
 permalink: /cv/
 title: CV
 nav: true
-nav_order: 2
+nav_order: 3
 ---
 
 <i class="fa-solid fa-file-pdf"></i> [**Download my full CV (PDF)**]({{ '/assets/pdf/CV.pdf' | relative_url }})
@@ -26,7 +26,7 @@ See also my [arXiv author page](https://arxiv.org/a/somasundaram_s_1), [Google S
 
 ### Talks
 
-- [Talk title], [Seminar or conference name], [Place], [Month Year]
+See the [talks](/talks/) page.
 
 ### Teaching
 

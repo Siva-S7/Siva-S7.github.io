@@ -4,7 +4,7 @@ permalink: /teaching/
 title: teaching
 description: Courses I have taught or assisted at Purdue University.
 nav: true
-nav_order: 3
+nav_order: 4
 ---
 
 ### Purdue University

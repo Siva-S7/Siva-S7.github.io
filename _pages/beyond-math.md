@@ -4,7 +4,7 @@ permalink: /beyond-math/
 title: beyond math
 description: Places I have been and moments I have enjoyed outside the office.
 nav: true
-nav_order: 4
+nav_order: 5
 ---
 
 <!--
