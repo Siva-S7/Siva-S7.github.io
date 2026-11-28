@@ -17,7 +17,7 @@ profile:
     <p>+1 (765) 767-2557</p>
 
 selected_papers: true # set to true to list papers marked selected={true} in _bibliography/papers.bib
-social: true # includes social icons at the bottom of the page
+social: false # icons are placed right after the bio below instead of at the page bottom
 
 announcements:
   enabled: false
@@ -32,3 +32,7 @@ My research is in **commutative algebra**, **algebraic geometry**, and **represe
 
 Before coming to Purdue, I completed my undergraduate studies at [Amrita University (Amrita Vishwa Vidyapeetham)](https://www.amrita.edu/) in Coimbatore, India.
 Outside of mathematics, I enjoy traveling and photography. Some of my favorite photos are on the [beyond math](/beyond-math/) page.
+
+<div class="social">
+  <div class="contact-icons">{% social_links %}</div>
+</div>
