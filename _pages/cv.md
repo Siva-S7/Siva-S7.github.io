@@ -10,9 +10,9 @@ nav_order: 3
 
 ### Education
 
-- **Ph.D. in Mathematics**, Purdue University, West Lafayette, IN, [20XX]–present
+- **Ph.D. in Mathematics**, Purdue University, West Lafayette, IN, 2022–present
   - Advisor: [Bernd Ulrich](https://www.math.purdue.edu/~bulrich/)
-- **Undergraduate degree** [add degree name, e.g. B.Sc. in Mathematics], [Amrita University (Amrita Vishwa Vidyapeetham)](https://www.amrita.edu/), Coimbatore, India, [Year]
+- **B.Sc. in Mathematics**, [Amrita University (Amrita Vishwa Vidyapeetham)](https://www.amrita.edu/), Coimbatore, India, 2022
 
 ### Research Interests
 
