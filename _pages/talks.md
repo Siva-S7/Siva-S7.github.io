@@ -25,6 +25,7 @@ nav_order: 2
 - Arithmetic and Algebraic Geometry Bootcamp, Northwestern University, Evanston, August 2026
 - URiCA, University of Nebraska–Lincoln, August 2026
 - Singularities in Algebra and Geometry: A Conference Honoring Karen E. Smith, CIMAT, Guanajuato, Mexico, June 2025
+- Algebra Across Time: A Conference in Honor of Bill Heinzer, Purdue University, April 2025
 - UFE Fest, University of Notre Dame, 2024
 - Recent Trends in Commutative Algebra, IIT Bombay, 2024
 - Local Rings and Singularities, IIT Bombay, 2024
