@@ -14,9 +14,14 @@ nav_order: 2
 
 ### Seminar Talks
 
+- **An Approach to the Set-Theoretic Complete Intersection Question**, Student Commutative Algebra Seminar, Purdue University, November 2026
+- **Gorenstein Linkage of Ideals**, Commutative Algebra Seminar, Purdue University, November 2026
+- **Gorenstein Linkage Class of Ideals and New Evidence for the Glicci Conjecture**, IIT Madras, June 2026
+- **Doubly Layered Modules and Gorenstein Linkage**, Purdue University, April 2026
+- **Rao's Theorem on Linkage Class of Grade Two Ideals**, Student Commutative Algebra Seminar, Purdue University, March 2026
 - **Local Cohomology**, Student Commutative Algebra Seminar, Purdue University, 2024
-- **A Simple Proof of Erdos-Gallai Theorem**, Purdue University, 2023
-- **Proof of Strong Masons Conjecture**, Student Colloquium, Purdue University, 2023
+- **A Simple Proof of the Erdős–Gallai Theorem**, Purdue University, 2023
+- **Proof of the Strong Mason's Conjecture**, Student Colloquium, Purdue University, 2023
 
 ### Conferences and Workshops Attended
 
