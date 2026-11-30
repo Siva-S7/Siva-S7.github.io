@@ -34,5 +34,6 @@ Before coming to Purdue, I completed my undergraduate studies at [Amrita Univers
 Outside of mathematics, I enjoy travelling, music, dance, history, photography, and discussing politics. Some of my favorite photos are on the [beyond math](/beyond-math/) page.
 
 Here are my [Google Scholar](https://scholar.google.com/citations?user=0Iif41UAAAAJ) and [arXiv](https://arxiv.org/a/somasundaram_s_1) profiles.
+You can download my full CV [here, as a PDF]({{ '/assets/pdf/CV.pdf' | relative_url }}).
 
 **Useful links:** [Commutative Algebra (commalg.org)](https://www.commalg.org)
