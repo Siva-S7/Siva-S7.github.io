@@ -31,6 +31,7 @@ nav_order: 2
 - AxIOM: Commutative Algebra, Representation Theory, and Other Interactions, SLMath (formerly MSRI), Berkeley, January–February 2027
 - Arithmetic and Algebraic Geometry Bootcamp, Northwestern University, Evanston, August 2026
 - URiCA, University of Nebraska–Lincoln, August 2026
+- ATM Advanced Instructional School on Topics in Commutative Algebra and Algebraic Geometry, IIT Palakkad, Palakkad, India, June 2026
 - Singularities in Algebra and Geometry: A Conference Honoring Karen E. Smith, CIMAT, Guanajuato, Mexico, June 2025
 - Algebra Across Time: A Conference in Honor of Bill Heinzer, Purdue University, April 2025
 - UFE Fest, University of Notre Dame, 2024
