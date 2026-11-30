@@ -16,6 +16,7 @@ nav_order: 2
 
 - **An Approach to the Set-Theoretic Complete Intersection Question**, Student Commutative Algebra Seminar, Purdue University, November 2026
 - **Gorenstein Linkage of Ideals**, Commutative Algebra Seminar, Purdue University, November 2026
+- **Gorenstein Linkage Class of Ideals and New Evidence for the Glicci Conjecture**, IIT Madras, June 2026
 - **Gorenstein Linkage Class of Ideals and New Evidence for the Glicci Conjecture**, Chennai Mathematical Institute (CMI), Chennai, June 2026
 - **Gorenstein Linkage and Deformations**, Chennai Mathematical Institute (CMI), Chennai, June 2026
 - **Doubly Layered Modules and Gorenstein Linkage**, Purdue University, April 2026
