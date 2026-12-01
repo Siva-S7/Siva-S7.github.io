@@ -27,8 +27,6 @@ people:
     caption: Church of Sant'Antonio Taumaturgo, Trieste, 2023.
   - file: guanajuato-karen-smith.jpg
     caption: "With [Karen E. Smith](https://sites.lsa.umich.edu/kesmith/), Guanajuato, 2025."
-  - file: mexico-city-cathedral.jpg
-    caption: "Metropolitan Cathedral, Mexico City."
   - file: purdue-graduation.jpg
     caption: "With [Estepan Ashkarian](https://eashkari.github.io/), Purdue University."
   - file: conference-coffee.jpg
@@ -109,6 +107,8 @@ friends_and_family:
     caption: ""
 
 places:
+  - file: mexico-city-cathedral.jpg
+    caption: "Metropolitan Cathedral, Mexico City."
   - file: guanajuato-basilica-inside.jpg
     caption: "Guanajuato Basilica, 2025."
   - file: venice-grand-canal-night.jpg
