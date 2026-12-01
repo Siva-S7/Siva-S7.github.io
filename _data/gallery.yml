@@ -33,8 +33,6 @@ people:
     caption: "With [Estepan Ashkarian](https://eashkari.github.io/), Purdue University."
   - file: conference-coffee.jpg
     caption: "With [Paul Eakin](https://math.as.uky.edu/user/771) (middle) and [Benjamin Mudrak](https://benjaminmudrak.github.io/) (right), Bill Heinzer's retirement conference, Purdue University."
-  - file: guanajuato-basilica-inside.jpg
-    caption: ""
   - file: iit-madras-seminar-group.jpg
     caption: "After my talk at IIT Madras, June 2026. From left: [Manohar Kumar](https://sites.google.com/view/manohar-kumar-pmrf-update/home), Ganapathy, [A.V. Jayanthan](https://home.iitm.ac.in/jayanav/), me, [Sarang Sane](https://home.iitm.ac.in/sarang/), and [Vaibhav Pandey](https://vaibhav-pandey1.github.io/)."
   - file: iit-bombay-professor-1.jpg
@@ -49,18 +47,18 @@ people:
     caption: ""
   - file: india-beach-friends.jpg
     caption: ""
-  - file: family-balcony-india.jpg
-    caption: ""
   - file: quilting-room.jpg
     caption: "With [Irena Swanson](https://www.math.purdue.edu/~iswanso/) (left), [A.V. Jayanthan](https://home.iitm.ac.in/jayanav/) (middle), and [Siamak Yassemi](https://en.wikipedia.org/wiki/Siamak_Yassemi) (right), Irena explaining her quilt arts."
   - file: amrita-conference-professors.jpg
     caption: "With R. Balakrishnan and [Gyula O.H. Katona](https://users.renyi.hu/~ohkatona/), Graph Theory Conference, Amrita University, 2019. Prof. R. Balakrishnan has been a great influential figure in mathematics for many generations of mathematicians from India, especially Tamil Nadu."
-  - file: college-night-group.jpg
-    caption: ""
   - file: lecture-blackboard.jpg
     caption: "[Bernd Ulrich](https://www.math.purdue.edu/~bulrich/) lecturing at Jugal Bandi 2024, IIT Bombay."
 
 friends_and_family:
+  - file: family-balcony-india.jpg
+    caption: ""
+  - file: college-night-group.jpg
+    caption: ""
   - file: amrita-classmates.jpg
     caption: "Undergraduate friends."
   - file: amrita-campus-group.jpg
@@ -111,6 +109,8 @@ friends_and_family:
     caption: ""
 
 places:
+  - file: guanajuato-basilica-inside.jpg
+    caption: "Guanajuato Basilica, 2025."
   - file: venice-grand-canal-night.jpg
     caption: The Grand Canal at dusk, Venice, 2023
   - file: venice-canal.jpg
