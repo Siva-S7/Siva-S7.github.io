@@ -9,6 +9,10 @@
 # places: photos without people; shown as small tiles (caption appears on hover and when opened).
 
 people:
+  - file: linquan-last-day-purdue.jpg
+    caption: "With [Linquan Ma](https://www.math.purdue.edu/~ma326/) on Linquan's last day at Purdue University."
+  - file: ulrich-ma-kimura-restaurant.jpg
+    caption: "With [Bernd Ulrich](https://www.math.purdue.edu/~bulrich/), [Linquan Ma](https://www.math.purdue.edu/~ma326/), Kaito Kimura, and me, at Sharma's Kitchen."
   - file: ictp-2023-group.jpg
     caption: ICTP, Trieste, May 2023.
   - file: trieste-2023-friends.jpg
